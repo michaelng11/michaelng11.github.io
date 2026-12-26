@@ -13,6 +13,7 @@
   <script src="script.js" defer></script>
   <script src="micromouse.js" defer></script>
   <script src="ekg.js" defer></script>
+  <script src="logic.js" defer></script>
 </head>
 <body>
   <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -60,7 +61,7 @@
           <p class="description">I’m a UCLA <strong>electrical engineering student</strong> based in Los Angeles.</p>
           <div class="hero-actions">
             <a class="button primary" href="#projects">View projects <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a class="button secondary" href="output/pdf/michael-ng-resume.pdf" download="Ng_Michael_Resume.pdf" aria-label="Download résumé (PDF)">Résumé <svg aria-hidden="true"><use href="#download"/></svg></a>
+            <a class="button secondary" href="output/pdf/michael-ng-resume.pdf?v=202612" download="Ng_Michael_Resume.pdf" aria-label="Download résumé (PDF)">Résumé <svg aria-hidden="true"><use href="#download"/></svg></a>
             <div class="profile-icons">
               <a href="https://www.linkedin.com/in/michaelng111/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
               <a href="https://github.com/michaelng11" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
@@ -77,7 +78,7 @@
       <div class="wrap projects-header" data-reveal>
         <h2 id="project-heading">Selected projects.</h2>
         <div class="controls">
-          <span class="position" aria-live="polite" aria-atomic="true"><span id="current">01</span> / <span id="total">03</span></span>
+          <span class="position" aria-live="polite" aria-atomic="true"><span id="current">01</span> / <span id="total">04</span></span>
           <button class="circle previous" type="button" aria-label="Previous project" disabled><svg aria-hidden="true"><use href="#arrow"/></svg></button>
           <button class="circle next" type="button" aria-label="Next project"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
         </div>
@@ -249,6 +250,42 @@
               </div>
             </dialog>
           </article>
+          <article>
+            <button class="project-card" type="button" aria-haspopup="dialog" aria-controls="logic">
+              <span class="card-visual"><img src="assets/logic.svg" width="840" height="560" loading="lazy" alt=""></span>
+              <span class="category">Digital design &amp; FPGA</span>
+              <span class="project-name">Digital Logic Analyzer</span>
+              <span class="circle"><svg aria-hidden="true"><use href="#plus"/></svg></span>
+            </button>
+            <dialog class="project-detail" id="logic" aria-labelledby="logic-title">
+              <form method="dialog"><button class="circle close" aria-label="Close project"><svg aria-hidden="true"><use href="#plus"/></svg></button></form>
+              <div class="project-intro">
+                <div>
+                  <p class="category">Digital design &amp; FPGA &nbsp; / &nbsp; 2026</p>
+                  <h3 id="logic-title">Digital Logic Analyzer</h3>
+                  <p>I built an eight-channel logic analyzer on a Basys 3 FPGA. It captures digital signals at up to 100 million samples per second and sends them to a waveform viewer I wrote in JavaScript.</p>
+                  <div class="project-links">
+                    <a href="https://github.com/michaelng11/digitalLogicAnalyzer" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>View on GitHub<svg aria-hidden="true"><use href="#up-right"/></svg></a>
+                  </div>
+                </div>
+                <img src="assets/logic.svg" width="840" height="560" loading="lazy" alt="Illustration of an FPGA with digital signal traces.">
+              </div>
+              <div class="logic-body">
+                <h4>Capturing an edge.</h4>
+                <p>I wrote a six-state controller in Verilog to keep a rolling history of the inputs. When the selected signal changes state, the FPGA finishes filling a 2,048-sample buffer. That gives me a record of what happened before and after the trigger.</p>
+                <p>In this simulated counter test, each channel shows one bit of a count from 0 to 255. Move the cursor along the traces to read all eight bits at once. The orange line marks the trigger.</p>
+                <div class="logic-scope">
+                  <div class="logic-bar"><span>Counter preview</span><output for="logic-cursor" id="logic-value">0x00</output></div>
+                  <svg id="logic-traces" role="img" aria-label="Eight digital counter waveforms, least significant bit first"></svg>
+                  <input type="range" min="0" max="2047" value="1024" id="logic-cursor" aria-label="Sample position">
+                  <div class="logic-bar"><span id="logic-index">Sample 1024</span><span id="logic-time">0 ns</span></div>
+                </div>
+                <h4>A browser-based viewer.</h4>
+                <p>I designed a 115,200-baud UART protocol to connect the FPGA to my browser through the Web Serial API. The viewer lets me select a sample rate, trigger on a rising or falling edge, and export the capture as a CSV file.</p>
+                <a href="https://github.com/michaelng11/digitalLogicAnalyzer/blob/main/analyzer.html" target="_blank" rel="noopener noreferrer">Waveform viewer source <svg aria-hidden="true"><use href="#up-right"/></svg></a>
+              </div>
+            </dialog>
+          </article>
       </div>
     </section>
 
@@ -263,7 +300,7 @@
             <a href="https://www.linkedin.com/in/michaelng111/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>linkedin.com/in/michaelng111</a>
             <a href="https://github.com/michaelng11" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>https://github.com/michaelng11</a>
           </address>
-          <a class="button dark" href="output/pdf/michael-ng-resume.pdf" download="Ng_Michael_Resume.pdf">Download PDF <svg aria-hidden="true"><use href="#download"/></svg></a>
+          <a class="button dark" href="output/pdf/michael-ng-resume.pdf?v=202612" download="Ng_Michael_Resume.pdf">Download PDF <svg aria-hidden="true"><use href="#download"/></svg></a>
         </div>
         <div class="credentials" data-reveal>
           <details open>
@@ -276,7 +313,7 @@
                 </div>
                 <div class="resume-line">
                   <p>Bachelor of Science in Electrical Engineering, GPA: 3.6/4.0</p>
-                  <span>Expected June 2028</span>
+                  <span>Expected June 2029</span>
                 </div>
               </div>
             </div>
@@ -316,6 +353,16 @@
             <div class="entries">
               <div class="entry">
                 <div class="resume-line">
+                  <h3>Digital Logic Analyzer</h3>
+                  <span>Nov. 2026 &ndash; Dec. 2026</span>
+                </div>
+                <ul>
+                  <li>Designed an 8-channel logic analyzer in Verilog on a Basys 3 FPGA, implementing a 6-state FSM and 2,048-sample circular buffer for pre- and post-trigger capture at up to 100 MS/s</li>
+                  <li>Implemented a custom 115,200-baud UART protocol and developed a JavaScript waveform viewer using the Web Serial API for configurable edge triggering, sample rates, and waveform visualization</li>
+                </ul>
+              </div>
+              <div class="entry">
+                <div class="resume-line">
                   <h3>Micromouse — Autonomous Maze-Solving Robot</h3>
                   <span>Sept. 2025 – May 2026</span>
                 </div>
@@ -331,7 +378,7 @@
                   <span>Sept. 2025 – Nov. 2025</span>
                 </div>
                 <ul>
-                  <li>Constructed a 3-electrode analog front end electrocardiogram resolving 1 mV cardiac signals with an AD623 instrumentation amplifier (500 ohm gain resistor, x201 voltage gain), as well as using a leg reference electrode for common-mode rejection</li>
+                  <li>Constructed a 3-electrode analog front end electrocardiogram resolving 1 mV cardiac signals with an AD623 instrumentation amplifier (x201 voltage gain), as well as using a leg reference electrode for common-mode rejection</li>
                   <li>Conditioned the output through a RC bandpass filter (0.16 to 16 Hz to filter out muscle/60 Hz power grid noise) and a non-inverting LM741 operational amplifier (for an additional 11x voltage gain)</li>
                   <li>Programmed an Arduino UNO to render the waveform live on an I2C OLED screen</li>
                 </ul>
