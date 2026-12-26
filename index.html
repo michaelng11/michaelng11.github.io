@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Michael Ng is an electrical engineering student at UCLA in Los Angeles.">
+  <title>Michael Ng — Electrical Engineering Student at UCLA</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="assets/chip-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/chip-180.png" sizes="180x180">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="micromouse.js" defer></script>
+  <script src="ekg.js" defer></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="13" height="13" rx="3"/>
+      <path d="M15 5V4a1 1 0 0 0-1-1H6a3 3 0 0 0-3 3v8a1 1 0 0 0 1 1h1"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M6.5 3H4a2 2 0 0 0-2 2.2A19 19 0 0 0 18.8 22a2 2 0 0 0 2.2-2v-3a2 2 0 0 0-1.6-2l-3.1-.8a2 2 0 0 0-2 .6L13 16.2a16 16 0 0 1-5.2-5.3l1.4-1.4a2 2 0 0 0 .5-2L8.5 4.4A2 2 0 0 0 6.5 3Z"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2ZM5.9 4.1a1.88 1.88 0 1 0 0 3.76 1.88 1.88 0 1 0 0-3.76ZM4.3 9.3v10.4h3.2V9.3zm5.3 0v10.4h3.25v-5.14c0-1.36.25-2.67 1.94-2.67 1.66 0 1.69 1.55 1.69 2.76v5.05h3.24V14c0-2.8-.6-4.97-3.89-4.97-1.57 0-2.63.86-3.06 1.69h-.04V9.3Z"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .5a11.75 11.75 0 0 0-3.72 22.9c.59.11.8-.25.8-.56v-2.18c-3.27.71-3.96-1.39-3.96-1.39-.54-1.36-1.31-1.72-1.31-1.72-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.8 2.75 1.28 3.42.98.11-.76.41-1.28.75-1.58-2.61-.29-5.35-1.3-5.35-5.8 0-1.28.46-2.33 1.21-3.15-.12-.3-.52-1.49.12-3.11 0 0 .99-.32 3.23 1.2a11.1 11.1 0 0 1 5.88 0c2.24-1.52 3.23-1.2 3.23-1.2.64 1.62.24 2.81.12 3.11a4.54 4.54 0 0 1 1.21 3.15c0 4.51-2.75 5.5-5.37 5.79.42.37.8 1.08.8 2.18v3.23c0 .31.21.68.81.56A11.75 11.75 0 0 0 12 .5Z"/>
+    </symbol>
+  </svg>
+
+  <div id="cursor" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="brand" href="#overview" aria-label="Michael Ng home">Michael Ng</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#overview" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Résumé</a>
+      </nav>
+      <a class="contact-link" href="mailto:michaelngzx@gmail.com">Get in touch <svg aria-hidden="true"><use href="#up-right"/></svg></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="overview" class="hero" aria-labelledby="name">
+      <div class="wrap hero-content">
+        <div class="intro">
+          <h1 id="name"><span>Hi, I’m</span> <em>Michael Ng.</em></h1>
+          <p class="description">I’m a UCLA <strong>electrical engineering student</strong> based in Los Angeles.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View projects <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="button secondary" href="output/pdf/michael-ng-resume.pdf" download="Ng_Michael_Resume.pdf" aria-label="Download résumé (PDF)">Résumé <svg aria-hidden="true"><use href="#download"/></svg></a>
+            <div class="profile-icons">
+              <a href="https://www.linkedin.com/in/michaelng111/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+              <a href="https://github.com/michaelng11" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <img class="hero-portrait" src="assets/michael-ng.jpg" width="400" height="400" alt="Portrait of Michael Ng" fetchpriority="high">
+        <a class="scroll-cue" href="#projects"><svg aria-hidden="true"><use href="#arrow"/></svg> Scroll to explore</a>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="project-heading">
+      <div class="wrap projects-header" data-reveal>
+        <h2 id="project-heading">Selected projects.</h2>
+        <div class="controls">
+          <span class="position" aria-live="polite" aria-atomic="true"><span id="current">01</span> / <span id="total">03</span></span>
+          <button class="circle previous" type="button" aria-label="Previous project" disabled><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="circle next" type="button" aria-label="Next project"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+      <div class="project-grid" data-reveal>
+          <article>
+            <button class="project-card" type="button" aria-haspopup="dialog" aria-controls="micromouse">
+              <span class="card-visual"><img src="assets/micromouse.webp" width="1650" height="1106" loading="lazy" alt=""></span>
+              <span class="category">Embedded systems</span>
+              <span class="project-name">Micromouse</span>
+              <span class="circle"><svg aria-hidden="true"><use href="#plus"/></svg></span>
+            </button>
+            <dialog class="project-detail" id="micromouse" aria-labelledby="mouse-title">
+              <form method="dialog"><button class="circle close" aria-label="Close project"><svg aria-hidden="true"><use href="#plus"/></svg></button></form>
+              <div class="project-intro">
+                <div>
+                  <p class="category">Embedded systems &nbsp; / &nbsp; 2025–2026</p>
+                  <h3 id="mouse-title">Micromouse</h3>
+                  <p>I built an autonomous robot that explores a 16&nbsp;×&nbsp;16 maze, returns to the start and races back to the center.</p>
+                  <div class="project-links">
+                    <a href="https://github.com/michaelng11/micromouse" target="_blank" rel="noopener noreferrer" aria-label="Hardware on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>Hardware<svg aria-hidden="true"><use href="#up-right"/></svg></a>
+                    <a href="https://github.com/michaelng11/Micromouse_2026_Code" target="_blank" rel="noopener noreferrer" aria-label="Firmware on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>Firmware<svg aria-hidden="true"><use href="#up-right"/></svg></a>
+                  </div>
+                </div>
+                <a class="project-render" href="assets/micromouse.webp" target="_blank" rel="noopener">
+                  <img src="assets/micromouse.webp" width="1650" height="1106" loading="lazy" alt="3D view of my Micromouse circuit board with four pairs of infrared sensors.">
+                  KiCad render <svg aria-hidden="true"><use href="#up-right"/></svg>
+                </a>
+              </div>
+              <div class="mouse-solver">
+                <div class="mouse-demo">
+                  <canvas id="maze" width="800" height="800" role="img" aria-label="Sample maze with Manhattan distances from the robot to each cell. The current goal is shaded blue."></canvas>
+                  <p id="maze-status" role="status">Ready to explore</p>
+                </div>
+                <div>
+                  <h4>Finding the center.</h4>
+                  <p>My C solver starts with only the outer walls on its map. Each time a sensor detects a new wall, a flood fill updates the shortest distance from every cell to the goal.</p>
+                  <p>Each number shows the Manhattan distance from the robot to that cell. It counts horizontal and vertical steps, ignoring walls. The blue trail shows the route the robot actually takes.</p>
+                  <div class="maze-controls">
+                    <button id="maze-play" type="button">
+                      <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4 20 12 6 20Z"/></svg>
+                      <span>Run simulation</span>
+                    </button>
+                    <button id="maze-reset" class="circle" type="button" aria-label="Reset simulation" title="Reset simulation" disabled>
+                      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 2 8M4 4v6h6"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="mouse-hardware">
+                <h4>On the board.</h4>
+                <p>I designed and hand-soldered a two-layer PCB around an STM32F205. Four infrared sensor pairs detect walls, and wheel encoders track motion. My PD controller uses that feedback to adjust the two motors through an L293DD driver.</p>
+                <div class="mouse-drawings">
+                  <a href="assets/micromouse-pcb.jpg" target="_blank" rel="noopener">
+                    <img src="assets/micromouse-pcb.jpg" width="886" height="1092" loading="lazy" alt="KiCad layout showing both copper layers and component footprints.">
+                    PCB layout <svg aria-hidden="true"><use href="#up-right"/></svg>
+                  </a>
+                  <a href="assets/micromouse-schematic.jpg" target="_blank" rel="noopener">
+                    <img src="assets/micromouse-schematic.jpg" width="1280" height="867" loading="lazy" alt="Micromouse power, motor driver and microcontroller circuits in KiCad.">
+                    Circuit schematic <svg aria-hidden="true"><use href="#up-right"/></svg>
+                  </a>
+                </div>
+              </div>
+            </dialog>
+          </article>
+          <article>
+            <button class="project-card" type="button" aria-haspopup="dialog" aria-controls="ekg">
+              <span class="card-visual"><img src="assets/ekg-board.webp" width="1690" height="1008" loading="lazy" alt=""></span>
+              <span class="category">Analog circuit design</span>
+              <span class="project-name">Electrocardiogram</span>
+              <span class="circle"><svg aria-hidden="true"><use href="#plus"/></svg></span>
+            </button>
+            <dialog class="project-detail" id="ekg" aria-labelledby="ekg-title">
+              <form method="dialog"><button class="circle close" aria-label="Close project"><svg aria-hidden="true"><use href="#plus"/></svg></button></form>
+              <div class="project-intro">
+                <div>
+                  <p class="category">Signal processing &nbsp; / &nbsp; 2025</p>
+                  <h3 id="ekg-title">Electrocardiogram</h3>
+                  <p>I built a three-electrode EKG and programmed an Arduino Uno to turn the circuit’s voltage signal into a heart rate reading on a 128&nbsp;×&nbsp;64 OLED.</p>
+                  <div class="project-links">
+                    <a href="https://github.com/michaelng11/electrocardiogram" target="_blank" rel="noopener noreferrer" aria-label="EKG project on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg aria-hidden="true"><use href="#up-right"/></svg></a>
+                    <a href="assets/ekg-eagle.zip" download aria-label="Download EAGLE board and schematic files (ZIP)">EAGLE files<svg aria-hidden="true"><use href="#download"/></svg></a>
+                  </div>
+                </div>
+                <a class="project-render" href="assets/ekg-board.webp" target="_blank" rel="noopener">
+                  <img src="assets/ekg-board.webp" width="1690" height="1008" loading="lazy" alt="3D rendering of the EKG board with two eight-pin packages, resistors and capacitors.">
+                  PCB render <svg aria-hidden="true"><use href="#up-right"/></svg>
+                </a>
+              </div>
+              <div class="ekg-circuit">
+                <h4>Amplifying a millivolt.</h4>
+                <p>I used an AD623 instrumentation amplifier for 201× gain. An RC filter limits the signal to roughly 0.16–16&nbsp;Hz, and an LM741 adds another 11× gain before the signal reaches the Arduino.</p>
+                <a href="assets/ekg-schematic.png" target="_blank" rel="noopener">
+                  <img src="assets/ekg-schematic.png" width="1394" height="784" loading="lazy" alt="EKG circuit with the AD623 input stage, RC band-pass filter and LM741 output stage.">
+                  Open schematic <svg aria-hidden="true"><use href="#up-right"/></svg>
+                </a>
+              </div>
+              <div class="ekg-signal">
+                <h4>From analog voltage to BPM.</h4>
+                <p>My <a href="https://github.com/michaelng11/electrocardiogram/blob/main/ekg.ino" target="_blank" rel="noopener noreferrer">Arduino code</a> detects heartbeats in the amplified voltage signal and measures the time between them. For example, one beat every 0.8&nbsp;seconds translates to 75&nbsp;beats per minute (BPM).</p>
+                <p>I average the last ten readings to keep the number on the display steady. Change the simulated input below to see how the average responds.</p>
+                <div class="ekg-monitor" role="group" aria-label="EKG simulation">
+                  <div class="ekg-row">
+                    <div class="ekg-reading">
+                      <span>10-beat average</span>
+                      <div><strong id="ekg-bpm">75</strong> BPM</div>
+                    </div>
+                    <button class="circle" id="ekg-toggle" type="button" aria-label="Pause simulation">
+                      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5v14M17 5v14"/></svg>
+                    </button>
+                  </div>
+                  <svg class="ekg-wave" aria-hidden="true" viewBox="0 0 800 150" preserveAspectRatio="none">
+                    <path vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <div class="ekg-row">
+                    <span>Simulated input (BPM)</span>
+                    <div class="ekg-rates" role="radiogroup" aria-label="Simulated input in beats per minute">
+                      <label><input type="radio" name="ekg-rate" value="60">60</label>
+                      <label><input type="radio" name="ekg-rate" value="75" checked>75</label>
+                      <label><input type="radio" name="ekg-rate" value="100">100</label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </dialog>
+          </article>
+          <article>
+            <button class="project-card" type="button" aria-haspopup="dialog" aria-controls="buck-boost">
+              <span class="card-visual"><img src="assets/buck-boost.webp" width="1728" height="1152" loading="lazy" alt=""></span>
+              <span class="category">Power electronics <span class="in-progress">In progress</span></span>
+              <span class="project-name">Buck-Boost Converter</span>
+              <span class="circle"><svg aria-hidden="true"><use href="#plus"/></svg></span>
+            </button>
+            <dialog class="project-detail" id="buck-boost" aria-labelledby="converter-title">
+              <form method="dialog"><button class="circle close" aria-label="Close project"><svg aria-hidden="true"><use href="#plus"/></svg></button></form>
+              <div class="project-intro">
+                <div>
+                  <p class="category">Bruin Racing Supermileage <span class="in-progress">In progress</span></p>
+                  <h3 id="converter-title">Buck-Boost<br>Converter</h3>
+                  <p>I’m designing a 1&nbsp;kW DC–DC converter to keep the 55&nbsp;V supply steady as the voltage from our car’s hydrogen fuel cell changes.</p>
+                  <div class="project-links">
+                    <a href="https://github.com/uugfuryemoji/SMV_Buck_Boost_2027/tree/Buck_Boost_Michael_Ng" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>View on GitHub<svg aria-hidden="true"><use href="#up-right"/></svg></a>
+                  </div>
+                </div>
+                <a class="project-render" href="https://www.ti.com/lit/ds/symlink/lm51770.pdf" target="_blank" rel="noopener noreferrer">
+                  <img src="assets/buck-boost.webp" width="1728" height="1152" loading="lazy" alt="Controller illustration over a detail of the KiCad schematic.">
+                  LM51770 datasheet <svg aria-hidden="true"><use href="#up-right"/></svg>
+                </a>
+              </div>
+              <div class="converter-design">
+                <h4>Circuit design.</h4>
+                <p>I selected the components and drew the schematic in KiCad. Before PCB layout, I simulated buck and boost operation in LTspice to check ripple current and stability across input voltages and loads.</p>
+                <div class="circuit-toolbar">
+                  <div class="circuit-views" role="radiogroup" aria-label="Schematic view">
+                    <label><input type="radio" name="circuit-view" value="full" checked>Full circuit</label>
+                    <label><input type="radio" name="circuit-view" value="controller">Controller</label>
+                    <label><input type="radio" name="circuit-view" value="power">Power stage</label>
+                  </div>
+                  <a href="assets/buck-boost-schematic.svg" target="_blank" rel="noopener">Open schematic <svg aria-hidden="true"><use href="#up-right"/></svg></a>
+                </div>
+                <div class="circuit-window">
+                  <img src="assets/buck-boost-schematic.svg" width="2810" height="1510" loading="lazy" alt="KiCad schematic of the buck-boost converter with an LM51770 controller, four MOSFETs and a 7.2 microhenry inductor.">
+                </div>
+                <div class="circuit-notes" aria-live="polite">
+                  <p class="full-note">The input is on the left and the output is on the right. I added seven test points to check voltages and switching signals during bring-up.</p>
+                  <p class="controller-note">The LM51770 monitors the output through the R13–R14 voltage divider. Its feedback pin, FB, senses changes in the output voltage.</p>
+                  <p class="power-note">Four MOSFETs switch current through a 7.2&nbsp;µH inductor. The converter steps the voltage down in buck mode and raises it in boost mode.</p>
+                </div>
+              </div>
+            </dialog>
+          </article>
+      </div>
+    </section>
+
+    <section id="resume" class="section" aria-labelledby="resume-heading">
+      <div class="wrap resume-layout">
+        <div class="resume-intro" data-reveal>
+          <h2 id="resume-heading">Résumé.</h2>
+          <address class="resume-contact">
+            <strong>Michael Ng</strong>
+            <a href="tel:+19165396342"><svg aria-hidden="true"><use href="#phone"/></svg>916-539-6342</a>
+            <a href="mailto:michaelngzx@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>michaelngzx@gmail.com</a>
+            <a href="https://www.linkedin.com/in/michaelng111/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>linkedin.com/in/michaelng111</a>
+            <a href="https://github.com/michaelng11" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>https://github.com/michaelng11</a>
+          </address>
+          <a class="button dark" href="output/pdf/michael-ng-resume.pdf" download="Ng_Michael_Resume.pdf">Download PDF <svg aria-hidden="true"><use href="#download"/></svg></a>
+        </div>
+        <div class="credentials" data-reveal>
+          <details open>
+            <summary>Education <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+            <div class="entries">
+              <div class="entry">
+                <div class="resume-line">
+                  <h3>University of California, Los Angeles</h3>
+                  <span>Los Angeles, CA</span>
+                </div>
+                <div class="resume-line">
+                  <p>Bachelor of Science in Electrical Engineering, GPA: 3.6/4.0</p>
+                  <span>Expected June 2028</span>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details open>
+            <summary>Experience <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+            <div class="entries">
+              <div class="entry">
+                <div class="resume-line">
+                  <h3>Bruin Racing Supermileage</h3>
+                  <span>Los Angeles, CA</span>
+                </div>
+                <div class="resume-line">
+                  <h4>Powertrain Team Member</h4>
+                  <span>Oct. 2026 – Present</span>
+                </div>
+                <ul>
+                  <li>Designed KiCad schematic and specified components for a 1 kW, 30 A pass-through buck-boost converter supplying 55 V, 12 V, and 5 V rails in a hydrogen fuel cell powertrain.</li>
+                  <li>Validated converter design in LTspice by simulating boost and buck modes across input and load conditions to verify ripple current and stability before layout</li>
+                </ul>
+              </div>
+              <div class="entry">
+                <div class="resume-line">
+                  <h4>Data Acquisition Team Member</h4>
+                  <span>Sept. 2025 – May 2026</span>
+                </div>
+                <ul>
+                  <li>Programmed front control board firmware in C on STM32F446RE microcontroller, driving horn, headlights, hazard, and turn signal outputs from CAN commands decoded in an RX FIFO interrupt</li>
+                  <li>Streamed throttle, brake, and pressure readings from ADS1118 SPI ADC onto CAN bus to communicate with other boards</li>
+                  <li>Validated front control board using a breadboard testbench and logic analyzer to verify transmitted CAN message IDs before PCB bring-up</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>Projects <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+            <div class="entries">
+              <div class="entry">
+                <div class="resume-line">
+                  <h3>Micromouse — Autonomous Maze-Solving Robot</h3>
+                  <span>Sept. 2025 – May 2026</span>
+                </div>
+                <ul>
+                  <li>Designed a 2-layer KiCad PCB around an STM32F205, integrating L293DD H-bridge motor drive and four IR emitter/phototransistor pairs; hand-soldered all components and debugged shorts with a multimeter</li>
+                  <li>Implemented closed-loop PD control leveraging encoder and IR sensor feedback for precise navigation</li>
+                  <li>Developed a flood fill algorithm in C that re-runs BFS across the 16x16 grid on every new wall discovery, in order to autonomously discover the fastest path to the goal</li>
+                </ul>
+              </div>
+              <div class="entry">
+                <div class="resume-line">
+                  <h3>Electrocardiogram</h3>
+                  <span>Sept. 2025 – Nov. 2025</span>
+                </div>
+                <ul>
+                  <li>Constructed a 3-electrode analog front end electrocardiogram resolving 1 mV cardiac signals with an AD623 instrumentation amplifier (500 ohm gain resistor, x201 voltage gain), as well as using a leg reference electrode for common-mode rejection</li>
+                  <li>Conditioned the output through a RC bandpass filter (0.16 to 16 Hz to filter out muscle/60 Hz power grid noise) and a non-inverting LM741 operational amplifier (for an additional 11x voltage gain)</li>
+                  <li>Programmed an Arduino UNO to render the waveform live on an I2C OLED screen</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>Technical Skills <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+            <div class="entries skills">
+              <p><strong>Programming &amp; HDL:</strong> C, C++, Verilog</p>
+              <p><strong>Engineering Tools:</strong> KiCad, LTspice, Xilinx Vivado, Git</p>
+              <p><strong>Hardware &amp; Embedded Systems:</strong> Schematic Capture, PCB Design, STM32, CAN, I2C, SPI, UART</p>
+              <p><strong>Test &amp; Prototyping:</strong> Oscilloscope, Multimeter, Logic Analyzer, Breadboarding</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="wrap" data-reveal>
+        <h2 id="contact-heading">Let’s talk.</h2>
+        <p>Have a project in mind or a role to discuss?</p>
+        <div class="contact-actions">
+          <a class="button primary" id="email" href="mailto:michaelngzx@gmail.com">michaelngzx@gmail.com <svg aria-hidden="true"><use href="#up-right"/></svg></a>
+          <button id="copy-email" type="button" class="circle" aria-label="Copy email address" title="Copy email address" hidden>
+            <svg aria-hidden="true"><use href="#copy"/></svg>
+          </button>
+          <span id="copy-status" role="status"></span>
+        </div>
+        <div class="profile-links">
+          <a href="https://www.linkedin.com/in/michaelng111/" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true"><use href="#up-right"/></svg></a>
+          <a href="https://github.com/michaelng11" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#up-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <small>© 2026 Michael Ng</small>
+    <a class="back-top" href="#overview">Back to top <svg class="reverse" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>
