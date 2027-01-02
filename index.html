@@ -62,7 +62,7 @@
           <p class="description">I’m a UCLA <strong>electrical engineering student</strong> based in Los Angeles.</p>
           <div class="hero-actions">
             <a class="button primary" href="#projects">View projects <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a class="button secondary" href="output/pdf/michael-ng-resume.pdf?v=d2d6aab1" download="Ng_Michael_Resume.pdf" aria-label="Download résumé (PDF)">Résumé <svg aria-hidden="true"><use href="#download"/></svg></a>
+            <a class="button secondary" href="output/pdf/michael-ng-resume.pdf?v=ed9ced7b" download="Ng_Michael_Resume.pdf" aria-label="Download résumé (PDF)">Résumé <svg aria-hidden="true"><use href="#download"/></svg></a>
             <div class="profile-icons">
               <a href="https://www.linkedin.com/in/michaelng111/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
               <a href="https://github.com/michaelng11" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
@@ -304,7 +304,7 @@
             <a href="https://www.linkedin.com/in/michaelng111/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>linkedin.com/in/michaelng111</a>
             <a href="https://github.com/michaelng11" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>https://github.com/michaelng11</a>
           </address>
-          <a class="button dark" href="output/pdf/michael-ng-resume.pdf?v=d2d6aab1" download="Ng_Michael_Resume.pdf">Download PDF <svg aria-hidden="true"><use href="#download"/></svg></a>
+          <a class="button dark" href="output/pdf/michael-ng-resume.pdf?v=ed9ced7b" download="Ng_Michael_Resume.pdf">Download PDF <svg aria-hidden="true"><use href="#download"/></svg></a>
         </div>
         <div class="credentials" data-reveal>
           <details open>
@@ -342,13 +342,13 @@
               </div>
               <div class="entry">
                 <div class="resume-line">
-                  <h4>Data Acquisition Team Member</h4>
+                  <h4>Embedded Software Team Member</h4>
                   <span>Sept. 2025 – May 2026</span>
                 </div>
                 <ul>
-                  <li>Programmed front control board firmware in C on STM32F446RE microcontroller, driving horn, headlights, hazard, and turn signal outputs from CAN commands decoded in an RX FIFO interrupt</li>
-                  <li>Streamed throttle, brake, and pressure readings from ADS1118 SPI ADC onto CAN bus to communicate with other boards</li>
-                  <li>Validated front control board using a breadboard testbench and logic analyzer to verify transmitted CAN message IDs before PCB bring-up</li>
+                  <li>Enabled CAN control of 4 vehicle functions by writing C firmware for the STM32F446RE to decode horn, headlight, hazard light, and turn signal commands in an RX FIFO interrupt handler</li>
+                  <li>Streamed 3 sensor signals to other boards over CAN by sampling throttle, brake and pressure readings from an ADS1118 ADC over SPI</li>
+                  <li>Verified CAN message IDs before PCB bring-up by capturing frames from the front control board with a logic analyzer on a breadboard test bench</li>
                 </ul>
               </div>
             </div>
